@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Gesture Cockpit Icon</title>
+    <style>
+      body {
+        margin: 0;
+      }
+
+      .icon {
+        align-items: center;
+        background:
+          radial-gradient(circle at 32% 28%, rgba(74, 245, 196, 0.2), transparent 28%),
+          radial-gradient(circle at 72% 76%, rgba(255, 178, 90, 0.18), transparent 28%),
+          linear-gradient(180deg, rgba(5, 10, 16, 0.98), rgba(3, 7, 12, 1));
+        display: grid;
+        height: 512px;
+        overflow: hidden;
+        place-items: center;
+        position: relative;
+        width: 512px;
+      }
+
+      .icon::before {
+        background:
+          linear-gradient(rgba(91, 241, 199, 0.05) 1px, transparent 1px),
+          linear-gradient(90deg, rgba(91, 241, 199, 0.05) 1px, transparent 1px);
+        background-size: 34px 34px;
+        content: "";
+        inset: 0;
+        opacity: 0.5;
+        position: absolute;
+      }
+
+      .ring {
+        border: 2px solid rgba(74, 245, 196, 0.72);
+        border-radius: 999px;
+        box-shadow:
+          0 0 44px rgba(74, 245, 196, 0.18),
+          inset 0 0 0 1px rgba(74, 245, 196, 0.12);
+        height: 278px;
+        position: absolute;
+        width: 278px;
+      }
+
+      .ring::before {
+        border: 2px dashed rgba(74, 245, 196, 0.34);
+        border-radius: 999px;
+        content: "";
+        inset: 32px;
+        position: absolute;
+      }
+
+      .shell {
+        background:
+          radial-gradient(circle at 50% 36%, rgba(74, 245, 196, 0.18), rgba(74, 245, 196, 0)),
+          linear-gradient(180deg, rgba(8, 14, 20, 0.96), rgba(6, 11, 16, 0.94));
+        border: 1px solid rgba(126, 214, 255, 0.2);
+        border-radius: 999px;
+        box-shadow:
+          inset 0 0 0 1px rgba(255, 255, 255, 0.04),
+          0 0 34px rgba(74, 245, 196, 0.18);
+        height: 208px;
+        position: absolute;
+        transform: rotate(18deg);
+        width: 208px;
+      }
+
+      .shell svg {
+        filter: drop-shadow(0 0 16px rgba(74, 245, 196, 0.28));
+        height: 100%;
+        padding: 26px;
+        width: 100%;
+      }
+
+      .arm,
+      .crosshair,
+      .rotor,
+      .lens {
+        fill: none;
+        stroke: rgba(236, 248, 255, 0.96);
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        stroke-width: 2.4;
+      }
+
+      .body,
+      .pack {
+        fill: rgba(255, 178, 90, 0.94);
+        stroke: rgba(255, 231, 198, 0.9);
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        stroke-width: 1.8;
+      }
+
+      .rotor {
+        fill: rgba(74, 245, 196, 0.12);
+      }
+
+      .lens {
+        fill: rgba(13, 20, 28, 0.9);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="icon">
+      <div class="ring"></div>
+      <div class="shell">
+        <svg viewBox="0 0 72 72" aria-hidden="true">
+          <g>
+            <path class="arm" d="M28 30 18 20M44 30 54 20M28 42 18 52M44 42 54 52" />
+            <circle class="rotor" cx="16" cy="18" r="6" />
+            <circle class="rotor" cx="56" cy="18" r="6" />
+            <circle class="rotor" cx="16" cy="54" r="6" />
+            <circle class="rotor" cx="56" cy="54" r="6" />
+            <rect class="body" x="25" y="23" width="22" height="24" rx="6" />
+            <rect class="pack" x="31" y="49" width="10" height="8" rx="3" />
+            <circle class="lens" cx="36" cy="40" r="4" />
+            <path class="crosshair" d="M36 14v7M36 51v7M14 36h7M51 36h7" />
+          </g>
+        </svg>
+      </div>
+    </div>
+  </body>
+</html>
